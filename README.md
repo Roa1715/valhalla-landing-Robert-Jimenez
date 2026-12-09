@@ -37,10 +37,11 @@ Hasta el momento se ha construido la base estructural del proyecto, la navegaci�
       - Contenedor `.testimonials-track` con tres tarjetas `<article>` (una destacada `.testimonials-card--featured` y dos `.testimonials-card`) para **Amelia Ortiz**, **Jacobo Restrepo** y **Mariana Quintero**, cada una con retrato local en `<header class="testimonials-author">` y cita en `<blockquote>`.
   - **Pie de página** (`<footer class="site-footer">`):
     - Contenedor `.container.footer-inner` con aviso de copyright (`© 2026 Valhalla`) y navegación secundaria (`.footer-links`) hacia Nosotros (`#about`), Servicios (`#services`), Testimonios (`#testimonials`) y volver arriba (`#home`).
-- **Fundamentos de CSS (`css/style.css`)**:
+- **Fundamentos de CSS y accesibilidad (`css/style.css`)**:
   - Definición de variables CSS en `:root` para colores, tipografía, radios y bordes.
-  - Reset global (`box-sizing: border-box`, `margin: 0`, `padding: 0`).
-  - Desplazamiento suave habilitado (`scroll-behavior: smooth`).
+  - Reset global (`box-sizing: border-box`, `margin: 0`, `padding: 0`) y configuración base en `html` y `body` (`scroll-behavior: smooth`, tipografía `Inter`, tema oscuro, `min-height: 100vh`, `line-height: 1.6` y `overflow-x: hidden`).
+  - Normalización de elementos multimedia y tipográficos (`img`, `svg`, `a`, `ul`, `button`, `input`).
+  - Utilidades y reglas de accesibilidad: foco visible con color de acento (`:focus-visible`), clase `.sr-only` para lectores de pantalla y estilos base para `.skip-link`.
 
 ---
 
@@ -109,6 +110,7 @@ Historial de commits recientes:
 5. `feat: setion de nosotros hecha`
 6. `feat: section de servicios hecha`
 7. `feat:section faq(preguntas) hecha`
+8. `feat:pagina sin css terminada`
 
 ---
 
