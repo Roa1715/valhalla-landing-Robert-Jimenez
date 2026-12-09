@@ -32,6 +32,11 @@ Hasta el momento se ha construido la base estructural del proyecto, la navegaci�
     - **Sección Preguntas frecuentes y boletín** (`<section id="faq" class="section-faq" aria-labelledby="faq-heading">`):
       - Contenedor `.container.faq-grid` con acordeón nativo sin JavaScript (`.faq-list`) compuesto por tres elementos `<details class="faq-item">` y `<summary>` (el primero desplegado por defecto con `open`).
       - Bloque de boletín (`.newsletter-box`) con título `#faq-heading`, descripción y formulario de suscripción estilo píldora (`.pill-form`) accesible con etiqueta `.sr-only`, campo `email` obligatorio y botón `.btn-accent`.
+    - **Sección Testimonios** (`<section id="testimonials" class="section-testimonials" aria-labelledby="testimonials-heading">`):
+      - Encabezado `.testimonials-header` con badge `.section-badge`, título `#testimonials-heading` e indicadores de carrusel `<nav class="carousel-dots">`.
+      - Contenedor `.testimonials-track` con tres tarjetas `<article>` (una destacada `.testimonials-card--featured` y dos `.testimonials-card`) para **Amelia Ortiz**, **Jacobo Restrepo** y **Mariana Quintero**, cada una con retrato local en `<header class="testimonials-author">` y cita en `<blockquote>`.
+  - **Pie de página** (`<footer class="site-footer">`):
+    - Contenedor `.container.footer-inner` con aviso de copyright (`© 2026 Valhalla`) y navegación secundaria (`.footer-links`) hacia Nosotros (`#about`), Servicios (`#services`), Testimonios (`#testimonials`) y volver arriba (`#home`).
 - **Fundamentos de CSS (`css/style.css`)**:
   - Definición de variables CSS en `:root` para colores, tipografía, radios y bordes.
   - Reset global (`box-sizing: border-box`, `margin: 0`, `padding: 0`).
@@ -46,6 +51,9 @@ valhalla-landing-Robert-Jimenez/
 ├── assets/
 │   ├── icons/                       # Directorio reservado para íconos
 │   └── img/
+│       ├── amelia.jpeg              # Retrato de testimonio (Amelia Ortiz)
+│       ├── jacobo.jpeg              # Retrato de testimonio (Jacobo Restrepo)
+│       ├── mariana.jpeg             # Retrato de testimonio (Mariana Quintero)
 │       └── progamador_persona.jpeg  # Imagen de la sección Nosotros
 ├── css/
 │   └── style.css       # Variables de diseño, reset global y estilos base
@@ -100,6 +108,7 @@ Historial de commits recientes:
 4. `feat: añadi la primera section de main`
 5. `feat: setion de nosotros hecha`
 6. `feat: section de servicios hecha`
+7. `feat:section faq(preguntas) hecha`
 
 ---
 
@@ -120,9 +129,9 @@ Historial de commits recientes:
 
 ## Próximos pasos
 
-- Estilizar el encabezado, el menú responsive y las secciones Hero, Nosotros, Servicios y Preguntas frecuentes en `css/style.css`.
-- Maquetar las secciones restantes dentro de `<main>` (`#testimonials`, `#pricing`) y el `<footer>`.
-- Incorporar los recursos gráficos restantes en `assets/icons/` y `assets/img/`.
+- Estilizar en `css/style.css` el encabezado, el menú responsive, todas las secciones de `<main>` (Hero, Nosotros, Servicios, Preguntas frecuentes y Testimonios) y el `<footer>`.
+- Maquetar la sección de Precios (`#pricing`, enlazada desde la navegación principal) si forma parte del alcance final.
+- Incorporar los íconos restantes en `assets/icons/` si se requiere.
 
 ---
 
