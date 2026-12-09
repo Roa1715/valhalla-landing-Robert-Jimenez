@@ -15,7 +15,12 @@
     <header id="home" class="site-header">
         <div class="container site-header">
             <a href="#home" class="brand-logo">Valhalla</a>
-
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir o cerrar menu de navegacion">
+            <label for="nav-toggle" class="nav-toggle-label" arial-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
             <nav>
                 <ul class="nav-list">
                     <li><a href="#home"></a>Inicio</li>
@@ -27,7 +32,26 @@
                 </ul>
             </nav>
         </div>
-
     </header>
+
+    <main id="main-content">
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="container hero-content">
+                <h1 id="hero-heading" class="hero-title">
+                    <span class="hero-title-accent">Soluciones inteligentes para hacer crecer</span>tu negocio en línea
+                </h1>
+                <p class="hero-description">
+                    uditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable
+                </p>
+                <form class="pill-form" action="#faq" method="get" aria-label="Formulario de subscricion principal">
+                    <label for="hero-email" class="sr-only">correo electronico</label>
+                    <input type="email" name="email" id="hero-email" placeholder="ejemplo@correo.com" autocomplete="email" required>
+                    <button type="submit" class="btn-accent">Suscirbirme</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
 </body>
 </html>

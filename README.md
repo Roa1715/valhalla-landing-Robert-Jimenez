@@ -1,0 +1,117 @@
+# Valhalla — Auditoría de Calidad y Seguridad de Software
+
+Landing page en desarrollo para **Valhalla**, enfocada en servicios de auditoría de calidad y seguridad de software.
+
+---
+
+## Avance realizado
+
+Hasta el momento se ha construido la base estructural del proyecto, la navegación semántica inicial y los fundamentos de estilos:
+
+- **Estructura del repositorio y flujo de ramas**:
+  - Inicialización del proyecto con ramas `main`, `develop` y la rama de trabajo actual `feature/semantic-html`.
+  - Organización de carpetas para estilos (`css/`), recursos gráficos (`assets/icons/`, `assets/img/`) y documentación (`README.md`, `PROMPTS.md`).
+- **Estructura HTML semántica (`index.html`)**:
+  - Configuración base de HTML5 (UTF-8, viewport responsive y título del sitio).
+  - Carga de la tipografía **Inter** desde Google Fonts (pesos `400`, `500`, `600` y `700`) y enlace a `css/style.css`.
+  - Encabezado (`<header id="home" class="site-header">`) con:
+    - Enlace de marca (`Valhalla`).
+    - Control de menú móvil sin JavaScript mediante `<input type="checkbox" id="nav-toggle">` y `<label>` con icono hamburguesa de tres líneas (`<span>`).
+    - Barra de navegación (`<nav>`) con enlaces planificados hacia las secciones: **Inicio** (`#home`), **Nosotros** (`#about`), **Servicios** (`#services`), **Preguntas** (`#faq`), **Testimonios** (`#testimonials`) y **Precios** (`#pricing`).
+  - Contenedor `<main id="main-content">` con la **sección Hero** (`<section class="hero" aria-labelledby="hero-heading">`):
+    - Contenedor decorativo `.hero-glow` oculto para lectores de pantalla (`aria-hidden="true"`).
+    - Título principal `<h1>` con texto destacado (`.hero-title-accent`) y descripción de la propuesta de valor (`.hero-description`).
+    - Formulario de suscripción estilo píldora (`.pill-form`) con etiqueta accesible (`.sr-only`), campo de correo electrónico (`type="email"`, `autocomplete="email"`, `required`) y botón de envío (`.btn-accent`).
+- **Fundamentos de CSS (`css/style.css`)**:
+  - Definición de variables CSS en `:root` para colores, tipografía, radios y bordes.
+  - Reset global (`box-sizing: border-box`, `margin: 0`, `padding: 0`).
+  - Desplazamiento suave habilitado (`scroll-behavior: smooth`).
+
+---
+
+## Estructura del proyecto
+
+```text
+valhalla-landing-Robert-Jimenez/
+├── assets/
+│   ├── icons/          # Directorio reservado para íconos
+│   └── img/            # Directorio reservado para imágenes
+├── css/
+│   └── style.css       # Variables de diseño, reset global y estilos base
+├── index.html          # Estructura HTML semántica inicial
+├── PROMPTS.md          # Registro de prompts utilizados
+└── README.md           # Documentación del proyecto
+```
+
+---
+
+## Sistema de diseño base (`css/style.css`)
+
+| Variable | Valor | Uso |
+| :--- | :--- | :--- |
+| `--color-bg` | `#0D121C` | Fondo principal |
+| `--color-surface` | `#1C2333` | Superficies / tarjetas |
+| `--color-footer` | `#1E293B` | Fondo del pie de página |
+| `--color-accent` | `#D6F98A` | Color de acento principal |
+| `--color-text` | `#FFFFFF` | Texto principal |
+| `--color-muted` | `#8A93A6` | Texto secundario |
+| `--color-on-accent` | `#0D121C` | Texto sobre color de acento |
+| `--color-error` | `#FF6B6B` | Estados de error |
+| `--font-main` | `'Inter', sans-serif` | Tipografía principal |
+| `--radius-pill` | `999px` | Bordes tipo píldora (botones/etiquetas) |
+| `--radius-card` | `24px` | Bordes de tarjetas |
+| `--border-subtle` | `rgba(255, 255, 255, 0.1)` | Bordes sutiles |
+
+---
+
+## Tecnologías utilizadas
+
+- **HTML5** (estructura semántica)
+- **CSS3** (Custom Properties y estilos base)
+- **Google Fonts** (`Inter`)
+- **Git & GitHub** (control de versiones por ramas)
+
+---
+
+## Flujo de trabajo en Git
+
+Ramas configuradas en el repositorio:
+
+- `main`: rama principal.
+- `develop`: rama de integración.
+- `feature/semantic-html`: rama activa donde se desarrolla la estructura HTML semántica y la base CSS.
+
+Historial de commits recientes:
+
+1. `chore: initialize repository structure`
+2. `feat(html): add semantic landing structure and local svg assets`
+3. `feat:nav terminado, sin css`
+
+---
+
+## Cómo visualizarlo localmente
+
+1. Clona el repositorio:
+   ```bash
+   git clone https://github.com/Roa1715/valhalla-landing-Robert-Jimenez.git
+   cd valhalla-landing-Robert-Jimenez
+   ```
+2. Cambia a la rama de desarrollo actual si deseas ver los últimos avances:
+   ```bash
+   git checkout feature/semantic-html
+   ```
+3. Abre `index.html` directamente en tu navegador o mediante una extensión como **Live Server**.
+
+---
+
+## Próximos pasos
+
+- Estilizar el encabezado, el menú responsive y la sección Hero en `css/style.css`.
+- Maquetar las secciones restantes dentro de `<main>` (`#about`, `#services`, `#faq`, `#testimonials`, `#pricing`) y el `<footer>`.
+- Incorporar los recursos gráficos en `assets/icons/` y `assets/img/`.
+
+---
+
+## Autor
+
+- **Robert Jiménez** (`Roa1715`)
