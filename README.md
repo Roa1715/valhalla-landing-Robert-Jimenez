@@ -6,7 +6,7 @@ Landing page en desarrollo para **Valhalla**, enfocada en servicios de auditorí
 
 ## Avance realizado
 
-Hasta el momento se ha construido la base estructural del proyecto, la navegación semántica inicial y los fundamentos de estilos:
+Hasta el momento se ha construido la estructura HTML semántica completa de la landing page junto con su hoja de estilos responsive *mobile-first* en CSS puro (sin JavaScript):
 
 - **Estructura del repositorio y flujo de ramas**:
   - Inicialización del proyecto con ramas `main`, `develop` y la rama de trabajo actual `feature/semantic-html`.
@@ -37,11 +37,16 @@ Hasta el momento se ha construido la base estructural del proyecto, la navegaci�
       - Contenedor `.testimonials-track` con tres tarjetas `<article>` (una destacada `.testimonials-card--featured` y dos `.testimonials-card`) para **Amelia Ortiz**, **Jacobo Restrepo** y **Mariana Quintero**, cada una con retrato local en `<header class="testimonials-author">` y cita en `<blockquote>`.
   - **Pie de página** (`<footer class="site-footer">`):
     - Contenedor `.container.footer-inner` con aviso de copyright (`© 2026 Valhalla`) y navegación secundaria (`.footer-links`) hacia Nosotros (`#about`), Servicios (`#services`), Testimonios (`#testimonials`) y volver arriba (`#home`).
-- **Fundamentos de CSS y accesibilidad (`css/style.css`)**:
-  - Definición de variables CSS en `:root` para colores, tipografía, radios y bordes.
-  - Reset global (`box-sizing: border-box`, `margin: 0`, `padding: 0`) y configuración base en `html` y `body` (`scroll-behavior: smooth`, tipografía `Inter`, tema oscuro, `min-height: 100vh`, `line-height: 1.6` y `overflow-x: hidden`).
-  - Normalización de elementos multimedia y tipográficos (`img`, `svg`, `a`, `ul`, `button`, `input`).
-  - Utilidades y reglas de accesibilidad: foco visible con color de acento (`:focus-visible`), clase `.sr-only` para lectores de pantalla y estilos base para `.skip-link`.
+- **Estilos completos y diseño responsive (`css/style.css`)**:
+  - **Base y accesibilidad**: variables CSS en `:root`, reset global, tipografía `Inter`, tema oscuro, normalización de elementos (`img`, `svg`, `a`, `ul`, `button`, `input`), foco visible (`:focus-visible`), `.sr-only` y `.skip-link` (con estado `:focus`).
+  - **Componentes reutilizables**: `.container` (`max-width: 1140px`), `.section`, `.section-badge`, `.section-title` con tipografía fluida (`clamp()`), `.section-description` y botón `.btn-accent` con transición `:hover`.
+  - **Header sticky y menú móvil sin JS**: `.site-header` con `backdrop-filter: blur(10px)`, `.header-inner`, `.brand-logo` y control responsive con `.nav-toggle:checked ~ .site-nav`.
+  - **Sección Hero y formularios**: resplandor radial (`.hero-glow`), título fluido (`.hero-title`) y formulario tipo píldora (`.pill-form`) con validación visual nativa (`:not(:placeholder-shown):invalid`).
+  - **Secciones de contenido y footer**: grillas para **Nosotros** (`.about-grid`), **Servicios** (`.services-grid` e íconos circulares `.service-icon`), **Preguntas frecuentes** (`.faq-grid`, `.faq-item` y estado `[open]`), carrusel horizontal con `scroll-snap-type: x mandatory` y resaltado `:target` para **Testimonios** (`.testimonials-track`, `.testimonial-card`, `.testimonial-card--featured`, `.carousel-dots`) y pie de página (`.site-footer`, `.footer-inner`, `.footer-links`).
+  - **Media queries *mobile-first***:
+    - `min-width: 640px`: formulario `.pill-form` en fila integrada y tarjetas de testimonios al `50%`.
+    - `min-width: 768px`: navegación horizontal en escritorio, grillas de 2 columnas en `.about-grid`, `.services-grid` y `.faq-grid`, y footer en línea.
+    - `min-width: 1024px`: mayor espaciado vertical en `.section` (`5.5rem`) y tarjetas de testimonios al `42%`.
 
 ---
 
@@ -57,10 +62,10 @@ valhalla-landing-Robert-Jimenez/
 │       ├── mariana.jpeg             # Retrato de testimonio (Mariana Quintero)
 │       └── progamador_persona.jpeg  # Imagen de la sección Nosotros
 ├── css/
-│   └── style.css       # Variables de diseño, reset global y estilos base
-├── index.html          # Estructura HTML semántica inicial
-├── PROMPTS.md          # Registro de prompts utilizados
-└── README.md           # Documentación del proyecto
+│   └── style.css                    # Variables, componentes, estilos por sección y media queries
+├── index.html                       # Estructura HTML semántica completa de la landing
+├── PROMPTS.md                       # Registro de prompts utilizados
+└── README.md                        # Documentación del proyecto
 ```
 
 ---
@@ -86,8 +91,8 @@ valhalla-landing-Robert-Jimenez/
 
 ## Tecnologías utilizadas
 
-- **HTML5** (estructura semántica)
-- **CSS3** (Custom Properties y estilos base)
+- **HTML5** (estructura semántica y elementos interactivos nativos como `<details>`/`<summary>`)
+- **CSS3** (Custom Properties, Flexbox, CSS Grid, Scroll Snap y diseño responsive *mobile-first*)
 - **Google Fonts** (`Inter`)
 - **Git & GitHub** (control de versiones por ramas)
 
@@ -111,6 +116,7 @@ Historial de commits recientes:
 6. `feat: section de servicios hecha`
 7. `feat:section faq(preguntas) hecha`
 8. `feat:pagina sin css terminada`
+9. `feat:añadiendo estilos en css`
 
 ---
 
@@ -131,9 +137,9 @@ Historial de commits recientes:
 
 ## Próximos pasos
 
-- Estilizar en `css/style.css` el encabezado, el menú responsive, todas las secciones de `<main>` (Hero, Nosotros, Servicios, Preguntas frecuentes y Testimonios) y el `<footer>`.
+- Verificar consistencia entre clases de `index.html` y `css/style.css`, y realizar pruebas responsive en distintos tamaños de pantalla.
 - Maquetar la sección de Precios (`#pricing`, enlazada desde la navegación principal) si forma parte del alcance final.
-- Incorporar los íconos restantes en `assets/icons/` si se requiere.
+- Integrar la rama `feature/semantic-html` hacia `develop` y `main` una vez finalizadas las pruebas.
 
 ---
 
