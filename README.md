@@ -26,6 +26,9 @@ Hasta el momento se ha construido la base estructural del proyecto, la navegaci�
     - **Sección Nosotros** (`<section id="about" class="section" aria-labelledby="about-heading">`):
       - Contenedor `.container.about-grid` con etiqueta `.section-badge`, título `<h2>` (`#about-heading`), descripción de la metodología de auditoría y botón de llamado a la acción (`.btn-accent`) hacia `#services`.
       - Bloque multimedia `.about-media` con la imagen local `assets/img/progamador_persona.jpeg` y texto alternativo descriptivo.
+    - **Sección Servicios / Cómo funciona** (`<section id="services" class="section services">`):
+      - Contenedor `.container.services-grid` dividido en introducción (`.services-intro`, con badge `.section-badge`, título `#services-heading` y descripción) y lista de servicios (`.services-list`).
+      - Tres ítems (`.service-item`) con íconos SVG inline y bloque `.service-content`: **Publicación**, **Analítica** y **Acompañamiento**.
 - **Fundamentos de CSS (`css/style.css`)**:
   - Definición de variables CSS en `:root` para colores, tipografía, radios y bordes.
   - Reset global (`box-sizing: border-box`, `margin: 0`, `padding: 0`).
@@ -92,6 +95,7 @@ Historial de commits recientes:
 2. `feat(html): add semantic landing structure and local svg assets`
 3. `feat:nav terminado, sin css`
 4. `feat: añadi la primera section de main`
+5. `feat: setion de nosotros hecha`
 
 ---
 
@@ -112,8 +116,8 @@ Historial de commits recientes:
 
 ## Próximos pasos
 
-- Estilizar el encabezado, el menú responsive, la sección Hero y la sección Nosotros en `css/style.css`.
-- Maquetar las secciones restantes dentro de `<main>` (`#services`, `#faq`, `#testimonials`, `#pricing`) y el `<footer>`.
+- Estilizar el encabezado, el menú responsive y las secciones Hero, Nosotros y Servicios en `css/style.css`.
+- Maquetar las secciones restantes dentro de `<main>` (`#faq`, `#testimonials`, `#pricing`) y el `<footer>`.
 - Incorporar los recursos gráficos restantes en `assets/icons/` y `assets/img/`.
 
 ---
