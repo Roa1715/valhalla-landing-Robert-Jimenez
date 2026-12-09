@@ -18,10 +18,14 @@ Hasta el momento se ha construido la base estructural del proyecto, la navegaci�
     - Enlace de marca (`Valhalla`).
     - Control de menú móvil sin JavaScript mediante `<input type="checkbox" id="nav-toggle">` y `<label>` con icono hamburguesa de tres líneas (`<span>`).
     - Barra de navegación (`<nav>`) con enlaces planificados hacia las secciones: **Inicio** (`#home`), **Nosotros** (`#about`), **Servicios** (`#services`), **Preguntas** (`#faq`), **Testimonios** (`#testimonials`) y **Precios** (`#pricing`).
-  - Contenedor `<main id="main-content">` con la **sección Hero** (`<section class="hero" aria-labelledby="hero-heading">`):
-    - Contenedor decorativo `.hero-glow` oculto para lectores de pantalla (`aria-hidden="true"`).
-    - Título principal `<h1>` con texto destacado (`.hero-title-accent`) y descripción de la propuesta de valor (`.hero-description`).
-    - Formulario de suscripción estilo píldora (`.pill-form`) con etiqueta accesible (`.sr-only`), campo de correo electrónico (`type="email"`, `autocomplete="email"`, `required`) y botón de envío (`.btn-accent`).
+  - Contenedor `<main id="main-content">` con las secciones:
+    - **Sección Hero** (`<section class="hero" aria-labelledby="hero-heading">`):
+      - Contenedor decorativo `.hero-glow` oculto para lectores de pantalla (`aria-hidden="true"`).
+      - Título principal `<h1>` con texto destacado (`.hero-title-accent`) y descripción de la propuesta de valor (`.hero-description`).
+      - Formulario de suscripción estilo píldora (`.pill-form`) con etiqueta accesible (`.sr-only`), campo de correo electrónico (`type="email"`, `autocomplete="email"`, `required`) y botón de envío (`.btn-accent`).
+    - **Sección Nosotros** (`<section id="about" class="section" aria-labelledby="about-heading">`):
+      - Contenedor `.container.about-grid` con etiqueta `.section-badge`, título `<h2>` (`#about-heading`), descripción de la metodología de auditoría y botón de llamado a la acción (`.btn-accent`) hacia `#services`.
+      - Bloque multimedia `.about-media` con la imagen local `assets/img/progamador_persona.jpeg` y texto alternativo descriptivo.
 - **Fundamentos de CSS (`css/style.css`)**:
   - Definición de variables CSS en `:root` para colores, tipografía, radios y bordes.
   - Reset global (`box-sizing: border-box`, `margin: 0`, `padding: 0`).
@@ -34,8 +38,9 @@ Hasta el momento se ha construido la base estructural del proyecto, la navegaci�
 ```text
 valhalla-landing-Robert-Jimenez/
 ├── assets/
-│   ├── icons/          # Directorio reservado para íconos
-│   └── img/            # Directorio reservado para imágenes
+│   ├── icons/                       # Directorio reservado para íconos
+│   └── img/
+│       └── progamador_persona.jpeg  # Imagen de la sección Nosotros
 ├── css/
 │   └── style.css       # Variables de diseño, reset global y estilos base
 ├── index.html          # Estructura HTML semántica inicial
@@ -86,6 +91,7 @@ Historial de commits recientes:
 1. `chore: initialize repository structure`
 2. `feat(html): add semantic landing structure and local svg assets`
 3. `feat:nav terminado, sin css`
+4. `feat: añadi la primera section de main`
 
 ---
 
@@ -106,9 +112,9 @@ Historial de commits recientes:
 
 ## Próximos pasos
 
-- Estilizar el encabezado, el menú responsive y la sección Hero en `css/style.css`.
-- Maquetar las secciones restantes dentro de `<main>` (`#about`, `#services`, `#faq`, `#testimonials`, `#pricing`) y el `<footer>`.
-- Incorporar los recursos gráficos en `assets/icons/` y `assets/img/`.
+- Estilizar el encabezado, el menú responsive, la sección Hero y la sección Nosotros en `css/style.css`.
+- Maquetar las secciones restantes dentro de `<main>` (`#services`, `#faq`, `#testimonials`, `#pricing`) y el `<footer>`.
+- Incorporar los recursos gráficos restantes en `assets/icons/` y `assets/img/`.
 
 ---
 
