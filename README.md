@@ -29,6 +29,9 @@ Hasta el momento se ha construido la base estructural del proyecto, la navegaci�
     - **Sección Servicios / Cómo funciona** (`<section id="services" class="section services">`):
       - Contenedor `.container.services-grid` dividido en introducción (`.services-intro`, con badge `.section-badge`, título `#services-heading` y descripción) y lista de servicios (`.services-list`).
       - Tres ítems (`.service-item`) con íconos SVG inline y bloque `.service-content`: **Publicación**, **Analítica** y **Acompañamiento**.
+    - **Sección Preguntas frecuentes y boletín** (`<section id="faq" class="section-faq" aria-labelledby="faq-heading">`):
+      - Contenedor `.container.faq-grid` con acordeón nativo sin JavaScript (`.faq-list`) compuesto por tres elementos `<details class="faq-item">` y `<summary>` (el primero desplegado por defecto con `open`).
+      - Bloque de boletín (`.newsletter-box`) con título `#faq-heading`, descripción y formulario de suscripción estilo píldora (`.pill-form`) accesible con etiqueta `.sr-only`, campo `email` obligatorio y botón `.btn-accent`.
 - **Fundamentos de CSS (`css/style.css`)**:
   - Definición de variables CSS en `:root` para colores, tipografía, radios y bordes.
   - Reset global (`box-sizing: border-box`, `margin: 0`, `padding: 0`).
@@ -96,6 +99,7 @@ Historial de commits recientes:
 3. `feat:nav terminado, sin css`
 4. `feat: añadi la primera section de main`
 5. `feat: setion de nosotros hecha`
+6. `feat: section de servicios hecha`
 
 ---
 
@@ -116,8 +120,8 @@ Historial de commits recientes:
 
 ## Próximos pasos
 
-- Estilizar el encabezado, el menú responsive y las secciones Hero, Nosotros y Servicios en `css/style.css`.
-- Maquetar las secciones restantes dentro de `<main>` (`#faq`, `#testimonials`, `#pricing`) y el `<footer>`.
+- Estilizar el encabezado, el menú responsive y las secciones Hero, Nosotros, Servicios y Preguntas frecuentes en `css/style.css`.
+- Maquetar las secciones restantes dentro de `<main>` (`#testimonials`, `#pricing`) y el `<footer>`.
 - Incorporar los recursos gráficos restantes en `assets/icons/` y `assets/img/`.
 
 ---
